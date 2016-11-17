@@ -6,11 +6,10 @@ This project is just a list of useful links about informatic development.
 # Apache POI : 
 
 ## Official site
-https://poi.apache.org/
-## Tutorials 
-Tutorials point : https://www.tutorialspoint.com/apache_poi/index.htm
+* Official site : https://poi.apache.org/
+* Tutorials point : https://www.tutorialspoint.com/apache_poi/index.htm
 
-# Général :
+# General :
 * http://www.alsacreations.com/
 * http://www.w3schools.com/
 
